@@ -110,7 +110,7 @@ header ul li a:hover {
             rgba(61, 44, 46, 0.35),
             rgba(61, 44, 46, 0.35)
         ),
-        url("../pexels-peri-2149976252-35062137.jpg");
+        url("pexels-peri-2149976252-35062137.jpg");
 
     background-size: cover;
     background-position: center;
@@ -396,8 +396,7 @@ header ul li a:hover {
 .p3 img {
     width: 100%;
     height: 240px;
-        border-radius: 10px;
-
+    border-radius: 10px;
 }
 
 .collection-row2 {
@@ -582,7 +581,7 @@ header ul li a:hover {
     background-image: linear-gradient(
         rgba(61, 44, 46, 0.25),
         rgba(61, 44, 46, 0.25)
-    ), url("../img/back.jpg");
+    ), url("back.jpg");
 
     background-repeat: no-repeat;
     background-size: cover;
@@ -637,9 +636,6 @@ header ul li a:hover {
     color: #FFFFFF;
 }
 
-
-
-/* Pricing Table Section */
 
 
 /* Pricing Table Section */
@@ -786,7 +782,7 @@ header ul li a:hover {
     background-image: linear-gradient(
         rgba(61, 44, 46, 0.55),
         rgba(61, 44, 46, 0.55)
-    ), url("../img/team.png");
+    ), url("team.png");
 
     background-repeat: no-repeat;
     background-size: cover;
