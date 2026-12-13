@@ -1,113 +1,38 @@
-/* =========================================
-   1. الخط الصغير تحت كل العناوين الرئيسية
-   ========================================= */
-.welcome-section h2,
-.collections h2,
-.services-section h2,
-.pricing-section h2,
-.team-section h2,
-.news-section h2 {
-    position: relative;
-    padding-bottom: 15px;
-}
+.p6 img {
 
-.welcome-section h2::after,
-.collections h2::after,
-.services-section h2::after,
-.pricing-section h2::after,
-.team-section h2::after,
-.news-section h2::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    margin-left: -35px; /* نصف عرض الخط عشان يتوسطن بالظبط */
-    width: 70px;
-    height: 4px;
-    background-color: #B76E79;
-    border-radius: 2px;
-}
+    display: block;
 
-/* خط عنوان About Bloomé (على الشمال زي الصورة) */
-.about-text h2 {
-    position: relative;
-    padding-bottom: 12px;
-}
+    transition: 0.5s;
 
-.about-text h2::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 65px;
-    height: 4px;
-    background-color: #B76E79;
-    border-radius: 2px;
 }
 
 
-/* =========================================
-   2. علامة الصح والـ 3 دوائر في قسم About
-   ========================================= */
-.about-text ul {
-    list-style: none;
-    padding-left: 0;
-}
-
-.about-text li {
-    color: #3D2C2E;
-    margin-bottom: 18px;
-}
-
-.about-text li i {
-    color: #B76E79;
-    margin-right: 8px;
-    font-weight: bold;
-}
-
-.image-dots {
-    text-align: center;
-    margin-top: 15px;
-}
-
-.image-dots span {
-    display: inline-block;
-    width: 10px;
-    height: 10px;
-    background-color: #D48C96;
-    border-radius: 50%;
-    margin: 0 4px;
-    cursor: pointer;
-}
-
-.image-dots span.active-dot,
-.image-dots span:hover {
-    background-color: #B76E79;
-}
-
-
-/* =========================================
-   3. تأثير الصور الـ 6 في Our Floral Collection
-   ========================================= */
-.p1, .p2, .p3, .p4, .p5, .p6 {
-    position: relative;
-    overflow: hidden;
-    border-radius: 10px;
-}
+/* Dark Overlay */
 
 .collection-overlay {
+
     position: absolute;
+
     top: 0;
     left: 0;
+
     width: 100%;
     height: 100%;
-    background-color: rgba(0, 0, 0, 0.55);
+
+    background-color: rgba(61, 44, 46, 0.65);
+
     text-align: center;
-    padding-top: 55px;
+
     opacity: 0;
-    visibility: hidden;
-    transition: 0.4s;
+
+    transition: 0.5s;
+
+    padding-top: 65px;
+
 }
+
+
+/* Show Overlay */
 
 .p1:hover .collection-overlay,
 .p2:hover .collection-overlay,
@@ -115,40 +40,71 @@
 .p4:hover .collection-overlay,
 .p5:hover .collection-overlay,
 .p6:hover .collection-overlay {
+
     opacity: 1;
-    visibility: visible;
+
 }
+
+
+/* Image Zoom */
+
+.p1:hover img,
+.p2:hover img,
+.p3:hover img,
+.p4:hover img,
+.p5:hover img,
+.p6:hover img {
+
+    transform: scale(1.05);
+
+}
+
+
+/* Collection Title */
 
 .collection-overlay h3 {
-    color: #D48C96;
-    font-size: 24px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    margin-bottom: 8px;
-}
 
-.collection-overlay p {
     color: #FFFFFF;
-    font-size: 16px;
-    font-weight: bold;
-    margin-bottom: 18px;
+
+    font-size: 23px;
+
+    margin-bottom: 25px;
+
 }
 
-.overlay-icons a {
+
+/* Social Icons */
+
+.collection-icons a {
+
     display: inline-block;
-    width: 42px;
-    height: 36px;
-    line-height: 36px;
+
+    width: 45px;
+    height: 45px;
+
+    line-height: 45px;
+
     background-color: #FFFFFF;
-    color: #3D2C2E;
-    border-radius: 8px;
+
+    color: #B76E79;
+
+    border-radius: 12px;
+
+    font-size: 23px;
+
     margin: 0 4px;
-    font-size: 17px;
+
     text-decoration: none;
+
     transition: 0.3s;
+
 }
 
-.overlay-icons a:hover {
+
+.collection-icons a:hover {
+
     background-color: #B76E79;
+
     color: #FFFFFF;
+
 }
