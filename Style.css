@@ -11,7 +11,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-
 /* Header */
 
 header {
@@ -23,7 +22,6 @@ header {
     z-index: 30;
     padding: 0 25px;
 }
-
 
 /* Logo */
 
@@ -40,7 +38,6 @@ header {
     line-height: 60px;
     margin-right: 20px;
 }
-
 
 /* Search Box */
 
@@ -63,7 +60,6 @@ header {
     width: 190px;
     padding-left: 8px;
 }
-
 
 /* Navigation */
 
@@ -92,7 +88,6 @@ header ul li a:hover {
     color: #D48C96;
 }
 
-
 /* Hero Section */
 
 .hero {
@@ -107,7 +102,6 @@ header ul li a:hover {
     text-align: center;
     margin-top: 60px;
 }
-
 
 /* Hero Content */
 
@@ -133,7 +127,6 @@ header ul li a:hover {
     line-height: 1.7;
     letter-spacing: 0;
 }
-
 
 /* Buttons */
 
@@ -163,7 +156,6 @@ header ul li a:hover {
     background-color: #B76E79;
 }
 
-
 /* Dropdown Menu */
 
 .has-dropdown {
@@ -185,7 +177,6 @@ header ul li a:hover {
     border-radius: 12px;
     z-index: 50;
 }
-
 
 /* Navigation Hover */
 
@@ -215,7 +206,6 @@ header ul li a:hover {
     color: #FFFFFF;
     border-radius: 12px;
 }
-
 
 /* Welcome Section */
 
@@ -247,7 +237,6 @@ header ul li a:hover {
     margin-top: 8px;
 }
 
-
 /* Cards Container */
 
 .cards-container {
@@ -260,7 +249,6 @@ header ul li a:hover {
     display: block;
     clear: both;
 }
-
 
 /* Cards */
 
@@ -281,8 +269,7 @@ header ul li a:hover {
     margin-right: 0;
 }
 
-
-/* Card Before Effect */
+/* Before Effect */
 
 .card::before {
     content: "";
@@ -297,10 +284,11 @@ header ul li a:hover {
     z-index: 0;
 }
 
+/* Hover Effect */
+
 .card:hover::before {
     width: 100%;
 }
-
 
 /* Card Content */
 
@@ -337,7 +325,6 @@ header ul li a:hover {
 .card:hover i {
     color: #3D2C2E;
 }
-
 
 /* Our Floral Collection */
 
@@ -404,7 +391,6 @@ header ul li a:hover {
     border-radius: 10px;
 }
 
-
 /* About Section */
 
 .about-section {
@@ -462,7 +448,6 @@ header ul li a:hover {
     height: auto;
     display: block;
 }
-
 
 /* Our Services Section */
 
@@ -549,7 +534,6 @@ header ul li a:hover {
     line-height: 1.6;
 }
 
-
 /* Statistics Section */
 
 .stats-section {
@@ -602,7 +586,6 @@ header ul li a:hover {
     color: #FFFFFF;
 }
 
-
 /* Pricing Table Section */
 
 .pricing-section {
@@ -618,6 +601,8 @@ header ul li a:hover {
     margin-bottom: 60px;
 }
 
+/* Pricing Container */
+
 .pricing-container {
     width: 80%;
     margin: auto;
@@ -628,7 +613,6 @@ header ul li a:hover {
     display: block;
     clear: both;
 }
-
 
 /* Pricing Cards */
 
@@ -722,7 +706,6 @@ header ul li a:hover {
     border-color: #B76E79;
 }
 
-
 /* Meet Our Florists Section */
 
 .florists-section {
@@ -797,7 +780,6 @@ header ul li a:hover {
     color: #FFFFFF;
 }
 
-
 /* Our Team Section */
 
 .team-section {
@@ -865,8 +847,7 @@ header ul li a:hover {
     margin-bottom: 18px;
 }
 
-
-/* Team Social Media */
+/* Social Media */
 
 .team-social a {
     width: 35px;
@@ -890,7 +871,6 @@ header ul li a:hover {
     border-color: #B76E79;
 }
 
-
 /* Recent News Section */
 
 .news-section {
@@ -906,6 +886,8 @@ header ul li a:hover {
     margin-bottom: 60px;
 }
 
+/* News Container */
+
 .news-container {
     width: 80%;
     margin: auto;
@@ -916,7 +898,6 @@ header ul li a:hover {
     display: block;
     clear: both;
 }
-
 
 /* News Cards */
 
@@ -935,7 +916,6 @@ header ul li a:hover {
     margin-right: 0;
 }
 
-
 /* News Image */
 
 .news-image {
@@ -952,15 +932,13 @@ header ul li a:hover {
     border-radius: 12px 12px 0 0;
 }
 
-
 /* News Information */
 
 .news-info {
-    padding: 32px 28px 35px;
+    padding: 30px 25px 35px;
     position: relative;
     z-index: 1;
 }
-
 
 /* News Details */
 
@@ -978,7 +956,6 @@ header ul li a:hover {
     margin-right: 5px;
 }
 
-
 /* News Title */
 
 .news-info h3 {
@@ -988,36 +965,17 @@ header ul li a:hover {
     line-height: 1.5;
 }
 
-
 /* News Paragraph */
 
 .news-info p {
     font-size: 15px;
     color: #777777;
-    line-height: 1.9;
-    margin-bottom: 22px;
+    line-height: 1.8;
+    letter-spacing: 0.3px;
+    margin-bottom: 15px;
 }
 
-
-/* Read More */
-
-.news-info a {
-    display: inline-block;
-    color: #B76E79;
-    font-size: 16px;
-    font-weight: bold;
-    text-decoration: none;
-    margin-top: 5px;
-    transition: 0.3s;
-}
-
-.news-info a:hover {
-    color: #3D2C2E;
-    text-decoration: underline;
-}
-
-
-/* News Before Effect */
+/* Before Effect */
 
 .news-card::before {
     content: "";
@@ -1027,12 +985,11 @@ header ul li a:hover {
     width: 50%;
     height: 0;
     background-color: #F5E6E8;
-    transition: height 0.5s ease;
+    transition: height 0.6s ease;
     z-index: 0;
 }
 
-
-/* News After Effect */
+/* After Effect */
 
 .news-card::after {
     content: "";
@@ -1042,18 +999,16 @@ header ul li a:hover {
     width: 50%;
     height: 0;
     background-color: #F5E6E8;
-    transition: height 0.5s ease;
+    transition: height 0.6s ease;
     z-index: 0;
 }
 
-
-/* News Hover: Bottom To Top */
+/* Hover Effect: Bottom To Top */
 
 .news-card:hover::before,
 .news-card:hover::after {
     height: 100%;
 }
-
 
 /* Footer */
 
@@ -1085,7 +1040,6 @@ header ul li a:hover {
     margin-right: 0;
 }
 
-
 /* Logo and About */
 
 .footer-item h2 {
@@ -1105,7 +1059,6 @@ header ul li a:hover {
     color: #E8D8C8;
     line-height: 1.8;
 }
-
 
 /* Quick Links */
 
@@ -1129,8 +1082,7 @@ header ul li a:hover {
     padding-left: 5px;
 }
 
-
-/* Footer Social Media */
+/* Social Media */
 
 .footer-social a {
     width: 38px;
@@ -1150,7 +1102,6 @@ header ul li a:hover {
     color: #FFFFFF;
 }
 
-
 /* Footer Bottom */
 
 .footer-bottom {
@@ -1166,9 +1117,7 @@ header ul li a:hover {
     font-size: 13px;
 }
 
-
 /* ========================= New Design Updates ========================= */
-
 
 /* Titles Underline */
 
@@ -1185,7 +1134,6 @@ header ul li a:hover {
     margin: 12px auto 0;
 }
 
-
 /* About Title Underline */
 
 .about-text h2::after {
@@ -1196,7 +1144,6 @@ header ul li a:hover {
     background-color: #B76E79;
     margin: 12px 0 0;
 }
-
 
 /* About Bloomé Check Marks */
 
@@ -1212,7 +1159,6 @@ header ul li a:hover {
     color: #B76E79;
     margin-right: 10px;
 }
-
 
 /* About Image Dots */
 
@@ -1237,7 +1183,6 @@ header ul li a:hover {
     background-color: #B76E79;
 }
 
-
 /* Collection Hover Effect */
 
 .p1, .p2, .p3, .p4, .p5, .p6 {
@@ -1251,7 +1196,6 @@ header ul li a:hover {
     display: block;
     transition: 0.5s;
 }
-
 
 /* Dark Overlay */
 
@@ -1277,14 +1221,12 @@ header ul li a:hover {
     opacity: 1;
 }
 
-
 /* Image Zoom */
 
 .p1:hover img, .p2:hover img, .p3:hover img,
 .p4:hover img, .p5:hover img, .p6:hover img {
     transform: scale(1.05);
 }
-
 
 /* Collection Title */
 
@@ -1293,7 +1235,6 @@ header ul li a:hover {
     font-size: 23px;
     margin-bottom: 25px;
 }
-
 
 /* Social Icons */
 
