@@ -664,7 +664,7 @@ header ul li a:hover {
     background-color: #FDF6F5;
 }
 
-.pricing-section h2 {
+.pricing-section > h2 {
     text-align: center;
     font-size: 35px;
     color: #3D2C2E;
@@ -884,7 +884,7 @@ header ul li a:hover {
     background-color: #FDF6F5;
 }
 
-.team-section h2 {
+.team-section > h2 {
     text-align: center;
     font-size: 35px;
     color: #3D2C2E;
@@ -977,7 +977,7 @@ header ul li a:hover {
     background-color: #F5E6E8;
 }
 
-.news-section h2 {
+.news-section > h2 {
     text-align: center;
     font-size: 35px;
     color: #3D2C2E;
@@ -1171,16 +1171,31 @@ header ul li a:hover {
 
 /* Titles Underline */
 
-.welcome-section h2::after,
+/* Underline below the word Why only */
+
+.welcome-section h2 span {
+    display: inline-block;
+}
+
+.welcome-section h2 span::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 5px;
+    background-color: #B76E79;
+    margin-top: 8px;
+}
+
+
+/* Underline below the other section titles */
+
 .collections h2::after,
-.about-text h2::after,
-.services-section h2::after,
+.services-section > h2::after,
 .pricing-section > h2::after,
 .team-section > h2::after,
 .news-section > h2::after {
 
     content: "";
-
     display: block;
 
     width: 90px;
@@ -1189,7 +1204,6 @@ header ul li a:hover {
     background-color: #B76E79;
 
     margin: 12px auto 0;
-
 }
 
 
@@ -1197,33 +1211,22 @@ header ul li a:hover {
 
 .about-text h2::after {
 
-    margin-left: 0;
+    content: "";
+    display: block;
 
+    width: 90px;
+    height: 5px;
+
+    background-color: #B76E79;
+
+    margin-top: 12px;
+    margin-left: 0;
 }
 
 
 /* =========================
-   Check Marks
+   About Check Marks
 ========================= */
-
-
-/* Why Choose Bloomé */
-
-.card p::before {
-
-    content: "\f00c";
-
-    font-family: "Font Awesome 6 Free";
-    font-weight: 900;
-
-    color: #B76E79;
-
-    margin-right: 7px;
-
-}
-
-
-/* About Bloomé */
 
 .about-text ul {
 
