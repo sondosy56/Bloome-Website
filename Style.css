@@ -18,11 +18,9 @@ header {
     width: 100%;
     height: 60px;
     background-color: #3D2C2E;
-
     position: fixed;
     top: 0;
     z-index: 30;
-
     padding: 0 25px;
 }
 
@@ -100,15 +98,12 @@ header ul li a:hover {
 .hero {
     width: 100%;
     height: 650px;
-
     background-image:
     linear-gradient(rgba(61, 44, 46, 0.35), rgba(61, 44, 46, 0.35)),
     url("pexels-peri-2149976252-35062137.jpg");
-
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-
     text-align: center;
     margin-top: 60px;
 }
@@ -150,24 +145,15 @@ header ul li a:hover {
     margin: 5px;
 }
 
-
-/* First Button */
-
 .btn-light {
     background-color: #FFFFFF;
     color: #3D2C2E;
 }
 
-
-/* Second Button */
-
 .btn-primary {
     background-color: #D48C96;
     color: #FFFFFF;
 }
-
-
-/* Hover */
 
 .btn-light:hover {
     background-color: #F5E6E8;
@@ -269,8 +255,6 @@ header ul li a:hover {
     margin: auto;
 }
 
-/* Clear Floats */
-
 .cards-container::after {
     content: "";
     display: block;
@@ -298,7 +282,7 @@ header ul li a:hover {
 }
 
 
-/* Before Effect */
+/* Card Before Effect */
 
 .card::before {
     content: "";
@@ -312,9 +296,6 @@ header ul li a:hover {
     border-radius: 12px;
     z-index: 0;
 }
-
-
-/* Hover Effect */
 
 .card:hover::before {
     width: 100%;
@@ -574,11 +555,9 @@ header ul li a:hover {
 .stats-section {
     width: 100%;
     height: 400px;
-
     background-image:
     linear-gradient(rgba(61, 44, 46, 0.25), rgba(61, 44, 46, 0.25)),
     url("back.jpg");
-
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -639,9 +618,6 @@ header ul li a:hover {
     margin-bottom: 60px;
 }
 
-
-/* Pricing Container */
-
 .pricing-container {
     width: 80%;
     margin: auto;
@@ -675,17 +651,11 @@ header ul li a:hover {
     margin-right: 0;
 }
 
-
-/* Card Titles */
-
 .pricing-card h3 {
     font-size: 23px;
     color: #3D2C2E;
     margin-bottom: 25px;
 }
-
-
-/* Prices */
 
 .pricing-card h2 {
     width: 110px;
@@ -698,18 +668,12 @@ header ul li a:hover {
     color: #B76E79;
 }
 
-
-/* Flowers Number */
-
 .pricing-card .price-size {
     color: #777777;
     font-size: 14px;
     margin-top: 8px;
     margin-bottom: 25px;
 }
-
-
-/* Features */
 
 .pricing-card p:not(.price-size) {
     color: #777777;
@@ -764,11 +728,9 @@ header ul li a:hover {
 .florists-section {
     width: 100%;
     height: 400px;
-
     background-image:
     linear-gradient(rgba(61, 44, 46, 0.55), rgba(61, 44, 46, 0.55)),
     url("team.png");
-
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -786,9 +748,6 @@ header ul li a:hover {
     display: block;
     clear: both;
 }
-
-
-/* Florist Items */
 
 .florist-item {
     width: 45%;
@@ -907,7 +866,7 @@ header ul li a:hover {
 }
 
 
-/* Social Media */
+/* Team Social Media */
 
 .team-social a {
     width: 35px;
@@ -958,107 +917,6 @@ header ul li a:hover {
     clear: both;
 }
 
-.news-card {
-    width: 30%;
-    float: left;
-    margin-right: 5%;
-    background-color: #FFFFFF;
-    border-radius: 12px;
-    border: 1px solid #D48C96;
-    position: relative;
-    overflow: hidden;
-    transition: 0.5s;
-}
-
-.news-card:last-child {
-    margin-right: 0;
-}
-
-.news-image {
-    width: 100%;
-}
-
-.news-image img {
-    width: 100%;
-    height: 220px;
-    display: block;
-    object-fit: cover;
-    border-radius: 12px 12px 0 0;
-}
-
-.news-info {
-    padding: 20px 15px;
-}
-
-.news-details {
-    margin-bottom: 20px;
-}
-
-.news-details span {
-    font-size: 12px;
-    color: #B76E79;
-    margin-right: 10px;
-}
-
-.news-details i {
-    margin-right: 3px;
-}
-
-.news-info h3 {
-    font-size: 19px;
-    color: #3D2C2E;
-    margin-bottom: 15px;
-}
-
-.news-info p {
-    font-size: 14px;
-    color: #777777;
-}
-
-
-/* Recent News Before Effect */
-
-.news-card::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 0;
-    height: 100%;
-    background-color: #F5E6E8;
-    transition: 0.5s;
-    z-index: 0;
-}
-
-
-
-/* Recent News Section */
-
-.news-section {
-    width: 100%;
-    padding: 80px 0;
-    background-color: #F5E6E8;
-}
-
-.news-section h2 {
-    text-align: center;
-    font-size: 35px;
-    color: #3D2C2E;
-    margin-bottom: 60px;
-}
-
-/* News Container */
-
-.news-container {
-    width: 80%;
-    margin: auto;
-}
-
-.news-container::after {
-    content: "";
-    display: block;
-    clear: both;
-}
 
 /* News Cards */
 
@@ -1071,12 +929,12 @@ header ul li a:hover {
     border: 1px solid #D48C96;
     position: relative;
     overflow: hidden;
-    transition: 0.5s;
 }
 
 .news-card:last-child {
     margin-right: 0;
 }
+
 
 /* News Image */
 
@@ -1094,19 +952,20 @@ header ul li a:hover {
     border-radius: 12px 12px 0 0;
 }
 
+
 /* News Information */
 
 .news-info {
-    padding: 25px 20px 30px;
+    padding: 32px 28px 35px;
     position: relative;
     z-index: 1;
-    background-color: #FFFFFF;
 }
+
 
 /* News Details */
 
 .news-details {
-    margin-bottom: 28px;
+    margin-bottom: 30px;
 }
 
 .news-details span {
@@ -1119,23 +978,26 @@ header ul li a:hover {
     margin-right: 5px;
 }
 
+
 /* News Title */
 
 .news-info h3 {
     font-size: 21px;
     color: #3D2C2E;
-    margin-bottom: 18px;
-    line-height: 1.4;
+    margin-bottom: 22px;
+    line-height: 1.5;
 }
 
-/* News Description */
+
+/* News Paragraph */
 
 .news-info p {
     font-size: 15px;
     color: #777777;
-    line-height: 1.7;
-    margin-bottom: 15px;
+    line-height: 1.9;
+    margin-bottom: 22px;
 }
+
 
 /* Read More */
 
@@ -1155,7 +1017,7 @@ header ul li a:hover {
 }
 
 
-/* Before Effect */
+/* News Before Effect */
 
 .news-card::before {
     content: "";
@@ -1165,11 +1027,12 @@ header ul li a:hover {
     width: 50%;
     height: 0;
     background-color: #F5E6E8;
-    transition: 0.5s;
+    transition: height 0.5s ease;
     z-index: 0;
 }
 
-/* After Effect */
+
+/* News After Effect */
 
 .news-card::after {
     content: "";
@@ -1179,25 +1042,16 @@ header ul li a:hover {
     width: 50%;
     height: 0;
     background-color: #F5E6E8;
-    transition: 0.5s;
+    transition: height 0.5s ease;
     z-index: 0;
 }
 
-/* Hover Effect: Bottom To Top */
+
+/* News Hover: Bottom To Top */
 
 .news-card:hover::before,
 .news-card:hover::after {
     height: 100%;
-}
-
-
-
-/* Keep News Content Above Effects */
-
-.news-image,
-.news-info {
-    position: relative;
-    z-index: 1;
 }
 
 
@@ -1276,7 +1130,7 @@ header ul li a:hover {
 }
 
 
-/* Social Media */
+/* Footer Social Media */
 
 .footer-social a {
     width: 38px;
@@ -1392,7 +1246,8 @@ header ul li a:hover {
     border-radius: 10px;
 }
 
-.p1 img, .p2 img, .p3 img, .p4 img, .p5 img, .p6 img {
+.p1 img, .p2 img, .p3 img,
+.p4 img, .p5 img, .p6 img {
     display: block;
     transition: 0.5s;
 }
