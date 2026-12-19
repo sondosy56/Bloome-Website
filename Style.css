@@ -902,7 +902,6 @@ header ul li a:hover {
 
 .news-card {
     width: 30%;
-    height: 530px;
     float: left;
     margin-right: 5%;
     background-color: #FFFFFF;
@@ -935,58 +934,52 @@ header ul li a:hover {
 /* News Information */
 
 .news-info {
-    padding: 22px 24px 26px;
+    padding: 20px 22px 24px;
     position: relative;
     z-index: 1;
-    height: calc(100% - 220px);
 }
 
 /* News Details */
 
 .news-details {
-    margin-bottom: 14px;
+    margin-bottom: 12px;
 }
 
 .news-details span {
-    font-size: 14px;
+    font-size: 13.5px;
     color: #B76E79;
     margin-right: 12px;
 }
 
 .news-details i {
-    margin-right: 5px;
+    margin-right: 4px;
 }
 
 /* News Title */
 
 .news-info h3 {
-    font-size: 20px;
+    font-size: 19px;
     color: #3D2C2E;
-    margin-bottom: 12px;
-    line-height: 1.4;
+    margin-bottom: 10px;
+    line-height: 1.35;
 }
 
 /* News Paragraph */
 
 .news-info p {
-    font-size: 14.5px;
+    font-size: 14px;
     color: #777777;
-    line-height: 1.65;
-    letter-spacing: 0.2px;
-    margin-bottom: 18px;
+    line-height: 1.6;
+    margin-bottom: 12px;
 }
 
 /* Read More Link */
 
 .news-info .read-more {
-    position: absolute;
-    left: 24px;
-    bottom: 24px;
-    z-index: 2;
     display: inline-block;
     color: #B76E79;
     text-decoration: none;
-    font-size: 14.5px;
+    font-size: 14px;
     font-weight: bold;
     transition: 0.3s;
 }
