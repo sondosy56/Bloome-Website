@@ -1,4 +1,3 @@
-
 /* General */
 
 * {
@@ -11,17 +10,21 @@ body {
     font-family: Arial, sans-serif;
 }
 
+
 /* Header */
 
 header {
     width: 100%;
     height: 60px;
     background-color: #3D2C2E;
+
     position: fixed;
     top: 0;
     z-index: 30;
+
     padding: 0 25px;
 }
+
 
 /* Logo */
 
@@ -35,9 +38,11 @@ header {
     font-size: 27px;
     font-weight: bold;
     text-decoration: none;
+
     line-height: 60px;
     margin-right: 20px;
 }
+
 
 /* Search Box */
 
@@ -45,8 +50,10 @@ header {
     display: inline-block;
     width: 280px;
     height: 38px;
+
     background-color: #FFFFFF;
     border-radius: 30px;
+
     padding: 0 15px;
 }
 
@@ -57,9 +64,11 @@ header {
 
 .search-box input {
     border: none;
+
     width: 190px;
     padding-left: 8px;
 }
+
 
 /* Navigation */
 
@@ -80,6 +89,7 @@ header ul li {
 header ul li a {
     color: #FFFFFF;
     text-decoration: none;
+
     font-size: 15px;
     font-weight: bold;
 }
@@ -88,20 +98,28 @@ header ul li a:hover {
     color: #D48C96;
 }
 
+
 /* Hero Section */
 
 .hero {
     width: 100%;
     height: 650px;
+
     background-image:
-    linear-gradient(rgba(61, 44, 46, 0.35), rgba(61, 44, 46, 0.35)),
-    url("pexels-peri-2149976252-35062137.jpg");
+        linear-gradient(
+            rgba(61, 44, 46, 0.35),
+            rgba(61, 44, 46, 0.35)
+        ),
+        url("../pexels-peri-2149976252-35062137.jpg");
+
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
     text-align: center;
     margin-top: 60px;
 }
+
 
 /* Hero Content */
 
@@ -109,12 +127,14 @@ header ul li a:hover {
     width: 80%;
     margin: auto;
     padding-top: 180px;
+
     color: #FFFFFF;
 }
 
 .hero-content h1 {
     font-size: 42px;
     font-weight: bold;
+
     margin-bottom: 20px;
     color: #FFFFFF;
 }
@@ -122,31 +142,44 @@ header ul li a:hover {
 .hero-content p {
     width: 65%;
     margin: 0 auto 25px;
+
     color: #FFFFFF;
     font-size: 16px;
     line-height: 1.7;
     letter-spacing: 0;
 }
 
+
 /* Buttons */
 
 .hero-buttons button {
     padding: 15px 25px;
+
     border: none;
     border-radius: 12px;
+
     font-size: 17px;
     margin: 5px;
 }
+
+
+/* First Button */
 
 .btn-light {
     background-color: #FFFFFF;
     color: #3D2C2E;
 }
 
+
+/* Second Button */
+
 .btn-primary {
     background-color: #D48C96;
     color: #FFFFFF;
 }
+
+
+/* Hover */
 
 .btn-light:hover {
     background-color: #F5E6E8;
@@ -155,6 +188,7 @@ header ul li a:hover {
 .btn-primary:hover {
     background-color: #B76E79;
 }
+
 
 /* Dropdown Menu */
 
@@ -168,15 +202,19 @@ header ul li a:hover {
 
 .dropdown {
     display: none;
+
     position: absolute;
     top: 100%;
     right: 0;
+
     width: 180px;
     background-color: #3D2C2E;
+
     list-style: none;
     border-radius: 12px;
     z-index: 50;
 }
+
 
 /* Navigation Hover */
 
@@ -197,6 +235,7 @@ header ul li a:hover {
 .dropdown li a {
     display: block;
     padding: 15px;
+
     color: #FFFFFF;
     text-decoration: none;
 }
@@ -207,12 +246,12 @@ header ul li a:hover {
     border-radius: 12px;
 }
 
+
 /* Welcome Section */
 
 .welcome-section {
     width: 100%;
     padding-top: 80px;
-    padding-bottom: 80px;
 }
 
 .welcome-section h2 {
@@ -222,20 +261,6 @@ header ul li a:hover {
     margin-bottom: 75px;
 }
 
-/* Underline Under Why Only */
-
-.welcome-section h2 span {
-    display: inline-block;
-}
-
-.welcome-section h2 span::after {
-    content: "";
-    display: block;
-    width: 100%;
-    height: 5px;
-    background-color: #B76E79;
-    margin-top: 8px;
-}
 
 /* Cards Container */
 
@@ -244,11 +269,15 @@ header ul li a:hover {
     margin: auto;
 }
 
+
+/* Clear Floats */
+
 .cards-container::after {
     content: "";
     display: block;
     clear: both;
 }
+
 
 /* Cards */
 
@@ -269,6 +298,7 @@ header ul li a:hover {
     margin-right: 0;
 }
 
+
 /* Before Effect */
 
 .card::before {
@@ -284,15 +314,20 @@ header ul li a:hover {
     z-index: 0;
 }
 
+
 /* Hover Effect */
 
 .card:hover::before {
     width: 100%;
 }
 
+
 /* Card Content */
 
-.card i, .card h3, .card p, .card a {
+.card i,
+.card h3,
+.card p,
+.card a {
     position: relative;
     z-index: 1;
 }
@@ -326,7 +361,8 @@ header ul li a:hover {
     color: #3D2C2E;
 }
 
-/* Our Floral Collection */
+
+/* Collections Section */
 
 .collections {
     width: 100%;
@@ -351,7 +387,9 @@ header ul li a:hover {
     margin-top: 50px;
 }
 
-.p1, .p2, .p3 {
+.p1,
+.p2,
+.p3 {
     width: 30%;
     height: 240px;
     float: left;
@@ -362,7 +400,9 @@ header ul li a:hover {
     margin-right: 0;
 }
 
-.p1 img, .p2 img, .p3 img {
+.p1 img,
+.p2 img,
+.p3 img {
     width: 100%;
     height: 240px;
     border-radius: 10px;
@@ -374,7 +414,9 @@ header ul li a:hover {
     margin-top: 40px;
 }
 
-.p4, .p5, .p6 {
+.p4,
+.p5,
+.p6 {
     width: 30%;
     height: 240px;
     float: left;
@@ -385,11 +427,14 @@ header ul li a:hover {
     margin-right: 0;
 }
 
-.p4 img, .p5 img, .p6 img {
+.p4 img,
+.p5 img,
+.p6 img {
     width: 100%;
     height: 240px;
     border-radius: 10px;
 }
+
 
 /* About Section */
 
@@ -411,7 +456,7 @@ header ul li a:hover {
 }
 
 .about-text {
-    width: 60%;
+    width: 55%;
     float: left;
     padding-top: 50px;
 }
@@ -448,6 +493,7 @@ header ul li a:hover {
     height: auto;
     display: block;
 }
+
 
 /* Our Services Section */
 
@@ -489,7 +535,8 @@ header ul li a:hover {
     position: relative;
 }
 
-.service-card:nth-child(3), .service-card:nth-child(6) {
+.service-card:nth-child(3),
+.service-card:nth-child(6) {
     margin-right: 0;
 }
 
@@ -510,7 +557,9 @@ header ul li a:hover {
     width: 100%;
 }
 
-.service-card i, .service-card h3, .service-card p {
+.service-card i,
+.service-card h3,
+.service-card p {
     position: relative;
     z-index: 1;
 }
@@ -534,19 +583,26 @@ header ul li a:hover {
     line-height: 1.6;
 }
 
+
 /* Statistics Section */
 
 .stats-section {
     width: 100%;
     height: 400px;
-    background-image:
-    linear-gradient(rgba(61, 44, 46, 0.25), rgba(61, 44, 46, 0.25)),
-    url("back.jpg");
+
+    background-image: linear-gradient(
+        rgba(61, 44, 46, 0.25),
+        rgba(61, 44, 46, 0.25)
+    ), url("../img/back.jpg");
+
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
 }
+
+
+/* Statistics Container */
 
 .stats-container {
     width: 80%;
@@ -560,6 +616,9 @@ header ul li a:hover {
     clear: both;
 }
 
+
+/* Statistics Items */
+
 .stat-item {
     width: 25%;
     height: 100%;
@@ -568,6 +627,9 @@ header ul li a:hover {
     padding-top: 120px;
 }
 
+
+/* Icons */
+
 .stat-item i {
     font-size: 35px;
     color: #B76E79;
@@ -575,16 +637,23 @@ header ul li a:hover {
     display: inline-block;
 }
 
+
+/* Numbers */
+
 .stat-item h3 {
     font-size: 25px;
     color: #FFFFFF;
     margin-bottom: 8px;
 }
 
+
+/* Description */
+
 .stat-item p {
     font-size: 15px;
     color: #FFFFFF;
 }
+
 
 /* Pricing Table Section */
 
@@ -601,6 +670,7 @@ header ul li a:hover {
     margin-bottom: 60px;
 }
 
+
 /* Pricing Container */
 
 .pricing-container {
@@ -613,6 +683,7 @@ header ul li a:hover {
     display: block;
     clear: both;
 }
+
 
 /* Pricing Cards */
 
@@ -635,11 +706,17 @@ header ul li a:hover {
     margin-right: 0;
 }
 
+
+/* Card Titles */
+
 .pricing-card h3 {
     font-size: 23px;
     color: #3D2C2E;
     margin-bottom: 25px;
 }
+
+
+/* Prices */
 
 .pricing-card h2 {
     width: 110px;
@@ -652,12 +729,18 @@ header ul li a:hover {
     color: #B76E79;
 }
 
+
+/* Flowers Number */
+
 .pricing-card .price-size {
     color: #777777;
     font-size: 14px;
     margin-top: 8px;
     margin-bottom: 25px;
 }
+
+
+/* Features */
 
 .pricing-card p:not(.price-size) {
     color: #777777;
@@ -693,7 +776,10 @@ header ul li a:hover {
     height: 100%;
 }
 
-.pricing-card h3, .pricing-card h2, .pricing-card p, .pricing-card button {
+.pricing-card h3,
+.pricing-card h2,
+.pricing-card p,
+.pricing-card button {
     position: relative;
     z-index: 1;
 }
@@ -706,18 +792,23 @@ header ul li a:hover {
     border-color: #B76E79;
 }
 
+
 /* Meet Our Florists Section */
 
 .florists-section {
     width: 100%;
     height: 400px;
-    background-image:
-    linear-gradient(rgba(61, 44, 46, 0.55), rgba(61, 44, 46, 0.55)),
-    url("team.png");
+
+    background-image: linear-gradient(
+        rgba(61, 44, 46, 0.55),
+        rgba(61, 44, 46, 0.55)
+    ), url("../img/team.png");
+
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
+
     padding-top: 100px;
 }
 
@@ -731,6 +822,9 @@ header ul li a:hover {
     display: block;
     clear: both;
 }
+
+
+/* Florist Items */
 
 .florist-item {
     width: 45%;
@@ -779,6 +873,7 @@ header ul li a:hover {
     line-height: 1.7;
     color: #FFFFFF;
 }
+
 
 /* Our Team Section */
 
@@ -830,7 +925,6 @@ header ul li a:hover {
     width: 100%;
     height: 250px;
     display: block;
-    object-fit: cover;
     border-radius: 12px 12px 0 0;
 }
 
@@ -846,6 +940,7 @@ header ul li a:hover {
     color: #B76E79;
     margin-bottom: 18px;
 }
+
 
 /* Social Media */
 
@@ -871,6 +966,7 @@ header ul li a:hover {
     border-color: #B76E79;
 }
 
+
 /* Recent News Section */
 
 .news-section {
@@ -886,8 +982,6 @@ header ul li a:hover {
     margin-bottom: 60px;
 }
 
-/* News Container */
-
 .news-container {
     width: 80%;
     margin: auto;
@@ -899,81 +993,76 @@ header ul li a:hover {
     clear: both;
 }
 
-/* News Cards */
-
 .news-card {
     width: 30%;
+    height: 610px;
     float: left;
     margin-right: 5%;
     background-color: #FFFFFF;
     border-radius: 12px;
     border: 1px solid #D48C96;
     position: relative;
-    overflow: hidden;
+    transition: 0.5s;
 }
 
 .news-card:last-child {
     margin-right: 0;
 }
 
-/* News Image */
-
 .news-image {
     width: 100%;
-    position: relative;
-    z-index: 1;
 }
 
 .news-image img {
     width: 100%;
     height: 220px;
     display: block;
-    object-fit: cover;
     border-radius: 12px 12px 0 0;
 }
 
-/* News Information */
-
 .news-info {
-    padding: 30px 25px 35px;
-    position: relative;
-    z-index: 1;
+    padding: 20px 15px;
 }
 
-/* News Details */
-
 .news-details {
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 }
 
 .news-details span {
-    font-size: 15px;
+    font-size: 12px;
     color: #B76E79;
-    margin-right: 12px;
+    margin-right: 10px;
 }
 
 .news-details i {
-    margin-right: 5px;
+    margin-right: 3px;
 }
-
-/* News Title */
 
 .news-info h3 {
-    font-size: 21px;
+    font-size: 19px;
     color: #3D2C2E;
-    margin-bottom: 22px;
-    line-height: 1.5;
-}
-
-/* News Paragraph */
-
-.news-info p {
-    font-size: 15px;
-    color: #777777;
-    line-height: 1.8;
-    letter-spacing: 0.3px;
     margin-bottom: 15px;
 }
+
+.news-info p {
+    font-size: 14px;
+    color: #777777;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.news-info a {
+    color: #B76E79;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.news-info .read-more {
+    display: inline-block;
+    margin-top: 10px;
+}
+
 
 /* Before Effect */
 
@@ -982,40 +1071,49 @@ header ul li a:hover {
     position: absolute;
     bottom: 0;
     left: 0;
-    width: 50%;
+    width: 100%;
     height: 0;
     background-color: #F5E6E8;
-    transition: height 0.6s ease;
+    transition: 0.5s;
+    border-radius: 12px;
     z-index: 0;
 }
 
-/* After Effect */
 
-.news-card::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    width: 50%;
-    height: 0;
-    background-color: #F5E6E8;
-    transition: height 0.6s ease;
-    z-index: 0;
-}
+/* Hover Effect */
 
-/* Hover Effect: Bottom To Top */
-
-.news-card:hover::before,
-.news-card:hover::after {
+.news-card:hover::before {
     height: 100%;
 }
 
-/* Footer */
+
+/* Card Content */
+
+.news-image,
+.news-info {
+    position: relative;
+    z-index: 1;
+}
+
+.news-card:hover h3 {
+    color: #B76E79;
+}
+
+.news-card:hover .news-details span {
+    color: #3D2C2E;
+}
+
+.news-card:hover .news-info p {
+    color: #3D2C2E;
+}
+
+
+/* Footer Section */
 
 .footer {
     width: 100%;
     background-color: #3D2C2E;
-    padding: 60px 0 20px;
+    padding-top: 60px;
 }
 
 .footer-container {
@@ -1033,12 +1131,12 @@ header ul li a:hover {
     width: 30%;
     float: left;
     margin-right: 5%;
-    margin-bottom: 40px;
 }
 
 .footer-item:last-child {
     margin-right: 0;
 }
+
 
 /* Logo and About */
 
@@ -1059,6 +1157,7 @@ header ul li a:hover {
     color: #E8D8C8;
     line-height: 1.8;
 }
+
 
 /* Quick Links */
 
@@ -1082,6 +1181,7 @@ header ul li a:hover {
     padding-left: 5px;
 }
 
+
 /* Social Media */
 
 .footer-social a {
@@ -1102,6 +1202,7 @@ header ul li a:hover {
     color: #FFFFFF;
 }
 
+
 /* Footer Bottom */
 
 .footer-bottom {
@@ -1115,144 +1216,4 @@ header ul li a:hover {
 .footer-bottom p {
     color: #E8D8C8;
     font-size: 13px;
-}
-
-/* ========================= New Design Updates ========================= */
-
-/* Titles Underline */
-
-.collections h2::after,
-.services-section > h2::after,
-.pricing-section > h2::after,
-.team-section > h2::after,
-.news-section > h2::after {
-    content: "";
-    display: block;
-    width: 90px;
-    height: 5px;
-    background-color: #B76E79;
-    margin: 12px auto 0;
-}
-
-/* About Title Underline */
-
-.about-text h2::after {
-    content: "";
-    display: block;
-    width: 90px;
-    height: 5px;
-    background-color: #B76E79;
-    margin: 12px 0 0;
-}
-
-/* About Bloomé Check Marks */
-
-.about-text ul {
-    list-style: none;
-    padding-left: 0;
-}
-
-.about-text li::before {
-    content: "\f00c";
-    font-family: "Font Awesome 6 Free";
-    font-weight: 900;
-    color: #B76E79;
-    margin-right: 10px;
-}
-
-/* About Image Dots */
-
-.about-image {
-    text-align: center;
-}
-
-.about-dots {
-    margin-top: 15px;
-}
-
-.about-dots span {
-    display: inline-block;
-    width: 12px;
-    height: 12px;
-    background-color: #CCCCCC;
-    border-radius: 50%;
-    margin: 0 5px;
-}
-
-.about-dots .active {
-    background-color: #B76E79;
-}
-
-/* Collection Hover Effect */
-
-.p1, .p2, .p3, .p4, .p5, .p6 {
-    position: relative;
-    overflow: hidden;
-    border-radius: 10px;
-}
-
-.p1 img, .p2 img, .p3 img,
-.p4 img, .p5 img, .p6 img {
-    display: block;
-    transition: 0.5s;
-}
-
-/* Dark Overlay */
-
-.collection-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background-color: rgba(61, 44, 46, 0.65);
-    text-align: center;
-    opacity: 0;
-    transition: 0.5s;
-    padding-top: 65px;
-}
-
-.p1:hover .collection-overlay,
-.p2:hover .collection-overlay,
-.p3:hover .collection-overlay,
-.p4:hover .collection-overlay,
-.p5:hover .collection-overlay,
-.p6:hover .collection-overlay {
-    opacity: 1;
-}
-
-/* Image Zoom */
-
-.p1:hover img, .p2:hover img, .p3:hover img,
-.p4:hover img, .p5:hover img, .p6:hover img {
-    transform: scale(1.05);
-}
-
-/* Collection Title */
-
-.collection-overlay h3 {
-    color: #FFFFFF;
-    font-size: 23px;
-    margin-bottom: 25px;
-}
-
-/* Social Icons */
-
-.collection-icons a {
-    display: inline-block;
-    width: 45px;
-    height: 45px;
-    line-height: 45px;
-    background-color: #FFFFFF;
-    color: #B76E79;
-    border-radius: 12px;
-    font-size: 23px;
-    margin: 0 4px;
-    text-decoration: none;
-    transition: 0.3s;
-}
-
-.collection-icons a:hover {
-    background-color: #B76E79;
-    color: #FFFFFF;
 }
